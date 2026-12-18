@@ -60,6 +60,12 @@ Backend and APIs in Node, TypeScript, and Rust. Frontends in plain HTML/CSS/JS t
 from a foldable phone to a desktop. One Arch Linux box, systemd, nginx, Tailscale, and a
 MikroTik I configure myself.
 
+## 🧭 How I ship
+
+- Build it, run it on my own server, and keep it maintained.
+- Prefer small, tidy, verifiable changes over big rewrites.
+- Ship for real users first, then polish.
+
 ## 📈 GitHub, honestly
 
 <p align="center">
