@@ -1,36 +1,43 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="thor — ThorHub" width="100%" />
-</p>
-
-<h3 align="center">Halo, saya thor 👋</h3>
-
-<p align="center">
-  Saya membangun layanan dan alat yang benar-benar saya pakai sendiri, lalu menjalankannya di server saya sendiri.
-  Fokus utama saya sekarang <b>ThorHub</b>, gateway LLM dengan portal member, kuota token, dan Playground.
+  <img src="assets/banner.svg" alt="thor — building ThorHub" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://me.thoragent.web.id"><img src="https://img.shields.io/badge/Portofolio-me.thoragent.web.id-8b7cf6?style=for-the-badge" alt="Portofolio" /></a>
-  <a href="https://llm.thormarket.site"><img src="https://img.shields.io/badge/ThorHub-llm.thormarket.site-c8f169?style=for-the-badge&labelColor=111111" alt="ThorHub" /></a>
+  <b>Indie builder from Indonesia.</b> Everything below runs on my own server,
+  serves real users, and is maintained by me end to end — code, deploy, network, support.
+</p>
+
+<p align="center">
+  <a href="https://llm.thormarket.site"><img src="https://img.shields.io/badge/⚡_ThorHub-live-c8f169?style=for-the-badge&labelColor=111111" alt="ThorHub live" /></a>
+  <a href="https://me.thoragent.web.id"><img src="https://img.shields.io/badge/Portfolio-me.thoragent.web.id-8b7cf6?style=for-the-badge&labelColor=111111" alt="Portfolio" /></a>
+  <a href="https://docs.thoragent.web.id"><img src="https://img.shields.io/badge/Docs-docs.thoragent.web.id-111111?style=for-the-badge&labelColor=111111" alt="Docs" /></a>
 </p>
 
 ---
 
-### ⚡ Project utama
+## ⚡ ThorHub — the main thing
 
-**[ThorHub](https://llm.thormarket.site)** — gateway LLM OpenAI-compatible dengan toko token, portal member, key tambahan untuk aplikasi, pemakaian per model, log aktivitas, dan Playground untuk mencoba model langsung dari browser.
+**[llm.thormarket.site](https://llm.thormarket.site)** · an OpenAI-compatible LLM gateway with a real storefront on top.
 
-### 🛠️ Yang juga saya bangun
+Members buy token packages with QRIS, get a master key, and manage everything from a portal I built:
+quota with per-model multipliers, extra keys for their apps, per-model usage, activity logs,
+top-ups, and a streaming **Playground** to try models in the browser. Strict quota checks run
+*before* a request starts, so nobody's balance goes negative mid-flight.
 
-| Project | Tentang |
-| --- | --- |
-| **CHRONOS** | Bot Discord publik dengan dashboard web untuk mengelola server |
-| **Thor Market** | Toko digital dengan pembayaran QRIS |
-| **Thor Agent** | AI agent terminal-first yang terus saya kembangkan |
-| **Thor Cloud** | Panel deploy pribadi multi-runtime dengan database on-demand |
-| **[Portofolio](https://me.thoragent.web.id)** | Halaman pribadi, backend Rust, data GitHub live |
+`Node.js` · `SQLite` · `nginx` · `Cloudflare Tunnel` · self-hosted on Arch Linux
 
-### 🧰 Tech stack
+## 🛠️ Also shipping
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **CHRONOS** | Public Discord bot with a web dashboard — server admins only ever see their own servers | TypeScript · Rust |
+| **[Thor Agent](https://github.com/thor726/Thor-agent)** | Terminal-first AI agent I build and use daily, with a plugin catalog and Android client | Python · Kotlin |
+| **Thor Cloud** | My private deploy panel: multi-runtime apps, on-demand databases, subdomains, logs | Rust |
+| **Thor Market** | Digital store with QRIS payments confirmed automatically from payment notifications | Node.js |
+| **[Portfolio](https://me.thoragent.web.id)** | [thor-portfolio](https://github.com/thor726/thor-portfolio) — Rust backend, live GitHub data, no framework | Rust |
+| **[ThorUI](https://github.com/thor726/thorhub-ui)** | Roblox UI library in ThorHub's black-and-gold style | Luau |
+
+## 🧰 What I work with
 
 <p>
   <img src="https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=node.js&logoColor=c8f169" alt="Node.js" />
@@ -43,15 +50,21 @@
   <img src="https://img.shields.io/badge/Cloudflare-111111?style=flat-square&logo=cloudflare&logoColor=8b7cf6" alt="Cloudflare" />
 </p>
 
-- Backend dan API: Node.js, TypeScript, Rust
-- Frontend: HTML, CSS, JavaScript, dashboard yang enak dibuka di HP sampai desktop
-- Server: Arch Linux self-hosted, systemd, nginx, Cloudflare Tunnel
-- Jaringan: MikroTik, Tailscale
+Backend and APIs in Node, TypeScript, and Rust. Frontends in plain HTML/CSS/JS that stay fast
+from a foldable phone to a desktop. One Arch Linux box, systemd, nginx, Tailscale, and a
+MikroTik I configure myself.
 
-### 📌 Prinsip kerja
-
-Kode ringkas, struktur folder rapi, UI yang tidak pasaran, dan hasil yang bisa dibuktikan, bukan sekadar kelihatan jadi.
+## 📈 GitHub, honestly
 
 <p align="center">
-  <sub>Portofolio: <a href="https://me.thoragent.web.id">me.thoragent.web.id</a> · ThorHub: <a href="https://llm.thormarket.site">llm.thormarket.site</a></sub>
+  <img src="assets/stats.svg" alt="GitHub stats" width="100%" />
+</p>
+
+<sub>Generated from the GitHub API by a workflow in this repo — no third-party widget that can break.</sub>
+
+---
+
+<p align="center">
+  <sub>Short code, tidy folders, UI that doesn't look like a template, and results you can verify.
+  <br/>Find me at <a href="https://me.thoragent.web.id">me.thoragent.web.id</a></sub>
 </p>

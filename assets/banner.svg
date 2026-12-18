@@ -1,26 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="thor — ThorHub">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="thor — building ThorHub">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0a0a0f"/>
-      <stop offset="0.55" stop-color="#17122b"/>
-      <stop offset="1" stop-color="#0a0a0f"/>
+      <stop offset="0" stop-color="#07070c"/><stop offset=".55" stop-color="#17102e"/><stop offset="1" stop-color="#07070c"/>
     </linearGradient>
-    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#c8f169"/>
-      <stop offset="1" stop-color="#8b7cf6"/>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c8f169"/><stop offset="1" stop-color="#8b7cf6"/>
     </linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#8b7cf6" stop-opacity=".45"/><stop offset="1" stop-color="#8b7cf6" stop-opacity="0"/></radialGradient>
   </defs>
-  <rect width="1200" height="300" fill="url(#bg)"/>
-  <g fill="none" stroke="#8b7cf6" stroke-opacity="0.25">
-    <circle cx="1040" cy="60" r="150"/>
-    <circle cx="1040" cy="60" r="105"/>
-    <circle cx="110" cy="275" r="120"/>
+  <style>
+    .spin{transform-origin:1010px 170px;animation:spin 44s linear infinite}
+    .spin2{transform-origin:1010px 170px;animation:spinr 34s linear infinite}
+    .pulse{animation:pulse 3.2s ease-in-out infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes spinr{to{transform:rotate(-360deg)}}
+    @keyframes pulse{0%,100%{opacity:.65}50%{opacity:1}}
+    text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  </style>
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <circle cx="1010" cy="170" r="230" fill="url(#glow)"/>
+  <g fill="none" stroke="#8b7cf6" stroke-opacity=".35">
+    <g class="spin"><circle cx="1010" cy="170" r="132" stroke-dasharray="4 10"/><circle cx="1142" cy="170" r="7" fill="#c8f169" stroke="none"/><circle cx="878" cy="170" r="5" fill="#8b7cf6" stroke="none"/></g>
+    <g class="spin2"><circle cx="1010" cy="170" r="92" stroke="#c8f169" stroke-opacity=".3" stroke-dasharray="2 8"/><circle cx="1010" cy="78" r="6" fill="#c8f169" stroke="none"/></g>
   </g>
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-    <text x="72" y="92" font-size="22" fill="#c8f169" letter-spacing="4">// THORHUB</text>
-    <text x="70" y="168" font-size="76" font-weight="700" fill="#f4f2ff">thor</text>
-    <text x="74" y="216" font-size="27" fill="#b9b3d9">Building ThorHub, bots, and self-hosted tools</text>
-    <rect x="74" y="240" width="220" height="5" rx="2.5" fill="url(#lime)"/>
-  </g>
-  <text x="1015" y="105" font-size="64" text-anchor="middle">⚡</text>
+  <text x="1010" y="196" font-size="72" text-anchor="middle" class="pulse">⚡</text>
+  <text x="72" y="84" font-size="21" letter-spacing="5" fill="#c8f169">// THOR726 — SELF-HOSTED, SHIPPED, LIVE</text>
+  <text x="68" y="172" font-size="92" font-weight="800" fill="#f4f2ff">thor<tspan fill="#c8f169">.</tspan></text>
+  <text x="74" y="222" font-size="28" fill="#c9c2ec">I build ThorHub — an LLM gateway people actually pay for,</text>
+  <text x="74" y="258" font-size="28" fill="#c9c2ec">plus the bots, panels, and tools around it.</text>
+  <rect x="74" y="284" width="300" height="6" rx="3" fill="url(#accent)"/>
 </svg>
