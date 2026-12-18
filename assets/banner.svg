@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="thor — ThorHub">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0a0f"/>
+      <stop offset="0.55" stop-color="#17122b"/>
+      <stop offset="1" stop-color="#0a0a0f"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c8f169"/>
+      <stop offset="1" stop-color="#8b7cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <g fill="none" stroke="#8b7cf6" stroke-opacity="0.25">
+    <circle cx="1040" cy="60" r="150"/>
+    <circle cx="1040" cy="60" r="105"/>
+    <circle cx="110" cy="275" r="120"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="72" y="92" font-size="22" fill="#c8f169" letter-spacing="4">// THORHUB</text>
+    <text x="70" y="168" font-size="76" font-weight="700" fill="#f4f2ff">thor</text>
+    <text x="74" y="216" font-size="27" fill="#b9b3d9">Building ThorHub, bots, and self-hosted tools</text>
+    <rect x="74" y="240" width="220" height="5" rx="2.5" fill="url(#lime)"/>
+  </g>
+  <text x="1015" y="105" font-size="64" text-anchor="middle">⚡</text>
+</svg>
