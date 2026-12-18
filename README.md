@@ -17,7 +17,7 @@
 
 ## 🚀 Start here
 
-- **[Thor Agent](https://github.com/thor726/Thor-agent)** — terminal-first AI agent, install and docs in the repo.
+- **[Thor Agent](https://github.com/thor726/Thor-agent)** — self-improving terminal-first AI agent that runs on your own server. Install and docs in the repo; questions and setups welcome in [Discussions](https://github.com/thor726/Thor-agent/discussions). A ⭐ star helps other self-hosters find it.
 - **[Documentation](https://docs.thoragent.web.id)** — guides and reference.
 - **[Portfolio](https://me.thoragent.web.id)** — projects and live GitHub data.
 
