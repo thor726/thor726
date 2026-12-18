@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>Indie builder from Indonesia.</b> Everything below runs on my own server,
+  <b>Indie builder from Indonesia (WIB, UTC+7).</b> Everything below runs on my own server,
   serves real users, and is maintained by me end to end — code, deploy, network, support.
 </p>
 
