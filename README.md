@@ -15,6 +15,12 @@
 
 ---
 
+## 🚀 Start here
+
+- **[Thor Agent](https://github.com/thor726/Thor-agent)** — terminal-first AI agent, install and docs in the repo.
+- **[Documentation](https://docs.thoragent.web.id)** — guides and reference.
+- **[Portfolio](https://me.thoragent.web.id)** — projects and live GitHub data.
+
 ## ⚡ ThorHub — the main thing
 
 **[llm.thormarket.site](https://llm.thormarket.site)** · an OpenAI-compatible LLM gateway with a real storefront on top.
